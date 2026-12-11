@@ -135,6 +135,33 @@ h2 {
     margin: 0.4rem 0 0;
 }
 
+/* Offers: icon, vertical rule, text */
+.offer {
+    display: flex;
+    gap: 1.5rem;
+    padding: 1.5rem;
+    border-radius: 0.75rem;
+}
+
+.offer img {
+    flex-shrink: 0;
+    align-self: center;
+    width: 96px;
+    height: 96px;
+}
+
+.offer > div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 1.5rem;
+    border-left: 1px solid var(--line);
+}
+
+.offer h3 {
+    font-size: 1.3rem;
+}
+
 .meta,
 .tech {
     font-size: 0.9rem;
@@ -278,5 +305,23 @@ footer {
 
     main {
         padding: 2rem 1rem;
+    }
+
+    .offer {
+        gap: 1rem;
+        padding: 1rem;
+    }
+
+    .offer img {
+        width: 64px;
+        height: 64px;
+    }
+
+    .offer > div {
+        padding-left: 1rem;
+    }
+
+    .offer h3 {
+        font-size: 1.15rem;
     }
 }

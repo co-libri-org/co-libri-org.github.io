@@ -31,7 +31,7 @@
 <main>
     <section id="offers">
         <div class="offers">
-            <div class="card offer">
+            <div class="card offer has-popup">
                 <img src="assets/img/offres/pilotage_projet.png" alt="" width="96" height="96">
                 <div>
                     <h3><button type="button" popovertarget="offer-pilotage">Pilotage de projet</button></h3>
@@ -43,7 +43,7 @@
                     <button type="button" class="close" popovertarget="offer-pilotage" popovertargetaction="hide" aria-label="Fermer">×</button>
                 </div>
             </div>
-            <div class="card offer">
+            <div class="card offer has-popup">
                 <img src="assets/img/offres/ingenierie_systemes.png" alt="" width="96" height="96">
                 <div>
                     <h3><button type="button" popovertarget="offer-ingenierie">Ingénierie et systèmes complexes</button></h3>
@@ -54,7 +54,7 @@
                     <button type="button" class="close" popovertarget="offer-ingenierie" popovertargetaction="hide" aria-label="Fermer">×</button>
                 </div>
             </div>
-            <div class="card offer">
+            <div class="card offer has-popup">
                 <img src="assets/img/offres/donnees_scientifiques.png" alt="" width="96" height="96">
                 <div>
                     <h3><button type="button" popovertarget="offer-donnees">Données scientifiques</button></h3>
@@ -70,32 +70,44 @@
 
     <section id="highlights">
         <h2>Réalisations</h2>
-        <article class="card">
-            <h3>CALIPSO : pilotage des bancs d'étalonnage de détecteurs de particules</h3>
+        <article class="card has-popup">
+            <h3><button type="button" popovertarget="real-calipso">CALIPSO : pilotage des bancs d'étalonnage de détecteurs de particules</button></h3>
             <p class="meta">IRAP/CNRS · depuis 2014</p>
-            <p>Système pilotant un canon à ions, deux canons à électrons et trois bancs de test ;
-                7 serveurs, interfaces sur 3 postes.</p>
-            <p class="result">En service continu depuis une dizaine d'années ; chaque nouvel instrument à
-                étalonner m'est confié.</p>
             <p class="tech">Qt/C++, C bas niveau, Debian/Linux, GitLab</p>
+            <div class="offer-popup" id="real-calipso" popover>
+                <h4>CALIPSO : pilotage des bancs d'étalonnage de détecteurs de particules</h4>
+                <p>Système pilotant un canon à ions, deux canons à électrons et trois bancs de test ;
+                    7 serveurs, interfaces sur 3 postes.</p>
+                <p class="result">En service continu depuis une dizaine d'années ; chaque nouvel instrument à
+                    étalonner m'est confié.</p>
+                <button type="button" class="close" popovertarget="real-calipso" popovertargetaction="hide" aria-label="Fermer">×</button>
+            </div>
         </article>
-        <article class="card">
-            <h3>BibHelioTech : méta-analyse de la littérature sur le vent solaire</h3>
+        <article class="card has-popup">
+            <h3><button type="button" popovertarget="real-bibheliotech">BibHelioTech : méta-analyse de la littérature sur le vent solaire</button></h3>
             <p class="meta">IRAP/CNRS · 2021-2025</p>
-            <p>Pipeline important des dizaines de milliers d'articles, extraction et stockage des
-                métadonnées pour enrichir les données plasma.</p>
-            <p class="result">Cité dans des publications (HAL, ADS).</p>
             <p class="tech">Python, Flask, Docker</p>
+            <div class="offer-popup" id="real-bibheliotech" popover>
+                <h4>BibHelioTech : méta-analyse de la littérature sur le vent solaire</h4>
+                <p>Pipeline important des dizaines de milliers d'articles, extraction et stockage des
+                    métadonnées pour enrichir les données plasma.</p>
+                <p class="result">Cité dans des publications (HAL, ADS).</p>
+                <button type="button" class="close" popovertarget="real-bibheliotech" popovertargetaction="hide" aria-label="Fermer">×</button>
+            </div>
         </article>
-        <article class="card">
-            <h3>Speasy : librairie Python d'accès aux données plasma</h3>
+        <article class="card has-popup">
+            <h3><button type="button" popovertarget="real-speasy">Speasy : librairie Python d'accès aux données plasma</button></h3>
             <p class="meta">CDPP · depuis 2026</p>
-            <p>Contributions à Speasy, librairie Python open source d'accès aux webservices de physique
-                spatiale : fournisseurs 3DView et HAPI, codecs CSV, binaire et NetCDF4, produits virtuels.</p>
-            <p class="result">8 contributions intégrées au projet officiel en 2026 ; les services du CDPP
-                interrogeables directement depuis Python.</p>
             <p class="tech">Python, HAPI, NetCDF4 ·
                 <a href="https://github.com/SciQLop/speasy/pulls?q=is%3Apr+author%3ARichardHitier">contributions sur GitHub</a></p>
+            <div class="offer-popup" id="real-speasy" popover>
+                <h4>Speasy : librairie Python d'accès aux données plasma</h4>
+                <p>Contributions à Speasy, librairie Python open source d'accès aux webservices de physique
+                    spatiale : fournisseurs 3DView et HAPI, codecs CSV, binaire et NetCDF4, produits virtuels.</p>
+                <p class="result">8 contributions intégrées au projet officiel en 2026 ; les services du CDPP
+                    interrogeables directement depuis Python.</p>
+                <button type="button" class="close" popovertarget="real-speasy" popovertargetaction="hide" aria-label="Fermer">×</button>
+            </div>
         </article>
         <p class="more"><a href="realisations.html">Voir toutes les réalisations →</a></p>
     </section>

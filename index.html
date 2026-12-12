@@ -31,29 +31,41 @@
 <main>
     <section id="offers">
         <div class="offers">
-            <div class="card offer">
+            <div class="card offer" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="offer-pilotage">
                 <img src="assets/img/offres/pilotage_projet.png" alt="" width="96" height="96">
                 <div>
                     <h3>Pilotage de projet</h3>
-                    <p>Maîtrise d'œuvre applicative : suivi complet du projet, de l'analyse du besoin
-                        au déploiement en production.</p>
                 </div>
             </div>
-            <div class="card offer">
+            <div class="card offer" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="offer-ingenierie">
                 <img src="assets/img/offres/ingenierie_systemes.png" alt="" width="96" height="96">
                 <div>
                     <h3>Ingénierie et systèmes complexes</h3>
-                    <p>Architectures full-stack distribuées, infrastructures DevOps.</p>
                 </div>
             </div>
-            <div class="card offer">
+            <div class="card offer" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="offer-donnees">
                 <img src="assets/img/offres/donnees_scientifiques.png" alt="" width="96" height="96">
                 <div>
                     <h3>Données scientifiques</h3>
-                    <p>Pipelines de traitement, archivage et diffusion pour missions spatiales.</p>
                 </div>
             </div>
         </div>
+        <dialog class="offer-dialog" id="offer-pilotage" aria-labelledby="offer-pilotage-title">
+            <h3 id="offer-pilotage-title">Pilotage de projet</h3>
+            <p>Maîtrise d'œuvre applicative : suivi complet du projet, de l'analyse du besoin
+                au déploiement en production.</p>
+            <form method="dialog"><button class="button">Fermer</button></form>
+        </dialog>
+        <dialog class="offer-dialog" id="offer-ingenierie" aria-labelledby="offer-ingenierie-title">
+            <h3 id="offer-ingenierie-title">Ingénierie et systèmes complexes</h3>
+            <p>Architectures full-stack distribuées, infrastructures DevOps.</p>
+            <form method="dialog"><button class="button">Fermer</button></form>
+        </dialog>
+        <dialog class="offer-dialog" id="offer-donnees" aria-labelledby="offer-donnees-title">
+            <h3 id="offer-donnees-title">Données scientifiques</h3>
+            <p>Pipelines de traitement, archivage et diffusion pour missions spatiales.</p>
+            <form method="dialog"><button class="button">Fermer</button></form>
+        </dialog>
     </section>
 
     <section id="highlights">
@@ -105,5 +117,19 @@
 
     <footer>Co-Libri (EI) · SIRET 502 135 825 00037 · © 2026</footer>
 </main>
+<script>
+    document.querySelectorAll('.offer[aria-controls]').forEach(function (card) {
+        var dialog = document.getElementById(card.getAttribute('aria-controls'));
+        function open() { dialog.showModal(); }
+        card.addEventListener('click', open);
+        card.addEventListener('keydown', function (e) {
+            if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); }
+        });
+        // Close when clicking the backdrop
+        dialog.addEventListener('click', function (e) {
+            if (e.target === dialog) dialog.close();
+        });
+    });
+</script>
 </body>
 </html>

@@ -162,6 +162,51 @@ h2 {
     font-size: 1.3rem;
 }
 
+.offer[role="button"] {
+    cursor: pointer;
+    transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.offer[role="button"]:hover,
+.offer[role="button"]:focus-visible {
+    border-color: var(--accent);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    outline: none;
+}
+
+/* Offer description popup */
+.offer-dialog {
+    max-width: min(32rem, calc(100vw - 2rem));
+    padding: 1.5rem 1.75rem;
+    border: 1px solid var(--line);
+    border-radius: 0.75rem;
+    color: var(--text);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.offer-dialog::backdrop {
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.offer-dialog h3 {
+    margin: 0 0 0.75rem;
+    font-size: 1.3rem;
+    color: var(--accent);
+}
+
+.offer-dialog form {
+    margin: 1.25rem 0 0;
+    text-align: right;
+}
+
+.offer-dialog .button {
+    margin: 0;
+    border: 0;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
 .meta,
 .tech {
     font-size: 0.9rem;
